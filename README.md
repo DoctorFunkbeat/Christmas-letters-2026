@@ -36,6 +36,7 @@
 <img width="689" height="559" alt="Untitled638_20261218112142" src="https://github.com/user-attachments/assets/b422c35e-a640-4314-8039-7c4429503088" /> --> 𝐃𝐢𝐧𝐨'𝐬!
 <img width="689" height="559" alt="Untitled639_20261219142911" src="https://github.com/user-attachments/assets/22f9b802-dedc-421c-8b23-948c90314a06" /> --> 𝐘𝐮𝐤𝐢'𝐬!
 <img width="689" height="559" alt="Untitled646_20261219144611" src="https://github.com/user-attachments/assets/e170573e-e3e1-4095-9146-77be3445a3cc" /> --> 𝐊𝐨𝐤𝐨'𝐬!
+<img width="689" height="559" alt="Untitled647_20261219150006" src="https://github.com/user-attachments/assets/280aff58-30a5-48d2-80ce-34afa837a2ca" /> --> 𝐊𝐚𝐭𝐬𝐮'𝐬!
 
 
 
