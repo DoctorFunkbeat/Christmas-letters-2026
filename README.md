@@ -31,6 +31,10 @@
 
 <img width="398" height="39" alt="IMG_7969" src="https://github.com/user-attachments/assets/2f223d27-eddd-4fc5-b33c-d9fa3281c59c" />
 
+# 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬 𝐝𝐨𝐨𝐝𝐥𝐞𝐬 !! (𝐛𝐞𝐥𝐨𝐰)
+
+<img width="689" height="559" alt="Untitled638_20261218112142" src="https://github.com/user-attachments/assets/b422c35e-a640-4314-8039-7c4429503088" /> --> 𝐃𝐢𝐧𝐨'𝐬!
+
 
 
 
