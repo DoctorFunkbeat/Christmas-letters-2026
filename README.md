@@ -32,7 +32,7 @@
 <img width="398" height="39" alt="IMG_7969" src="https://github.com/user-attachments/assets/2f223d27-eddd-4fc5-b33c-d9fa3281c59c" />
 
 # 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬 𝐝𝐨𝐨𝐝𝐥𝐞𝐬 !! (𝐛𝐞𝐥𝐨𝐰)
-
+<img width="689" height="559" alt="Untitled652_20261219163901" src="https://github.com/user-attachments/assets/edf94385-a8ce-4182-af47-3842eff5e478" /> --> 𝐈𝐳𝐳𝐲'𝐬! 
 <img width="689" height="559" alt="Untitled638_20261218112142" src="https://github.com/user-attachments/assets/b422c35e-a640-4314-8039-7c4429503088" /> --> 𝐃𝐢𝐧𝐨'𝐬!
 <img width="689" height="559" alt="Untitled639_20261219142911" src="https://github.com/user-attachments/assets/22f9b802-dedc-421c-8b23-948c90314a06" /> --> 𝐘𝐮𝐤𝐢'𝐬!
 <img width="689" height="559" alt="Untitled646_20261219144611" src="https://github.com/user-attachments/assets/e170573e-e3e1-4095-9146-77be3445a3cc" /> --> 𝐊𝐨𝐤𝐨'𝐬!
