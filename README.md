@@ -37,7 +37,8 @@
 <img width="689" height="559" alt="Untitled639_20261219142911" src="https://github.com/user-attachments/assets/22f9b802-dedc-421c-8b23-948c90314a06" /> --> 𝐘𝐮𝐤𝐢'𝐬!
 <img width="689" height="559" alt="Untitled646_20261219144611" src="https://github.com/user-attachments/assets/e170573e-e3e1-4095-9146-77be3445a3cc" /> --> 𝐊𝐨𝐤𝐨'𝐬!
 <img width="689" height="559" alt="Untitled647_20261219150006" src="https://github.com/user-attachments/assets/280aff58-30a5-48d2-80ce-34afa837a2ca" /> --> 𝐊𝐚𝐭𝐬𝐮'𝐬!
-<img width="689" height="559" alt="Untitled648_20261219152239" src="https://github.com/user-attachments/assets/4fd84388-b350-4d1f-b1e6-d8fd1b86652e" /> --> Zip's!
+<img width="689" height="559" alt="Untitled648_20261219152239" src="https://github.com/user-attachments/assets/4fd84388-b350-4d1f-b1e6-d8fd1b86652e" /> --> 𝐙𝐢𝐩'𝐬!
+<img width="689" height="559" alt="Untitled649_20261219153520" src="https://github.com/user-attachments/assets/f633abc7-241f-47db-bf95-745295dc2d9a" /> --> 𝐊𝐢𝐦'𝐬!0
 
 
 
