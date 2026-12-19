@@ -40,6 +40,8 @@
 <img width="689" height="559" alt="Untitled648_20261219152239" src="https://github.com/user-attachments/assets/4fd84388-b350-4d1f-b1e6-d8fd1b86652e" /> --> 𝐙𝐢𝐩'𝐬!
 <img width="689" height="559" alt="Untitled649_20261219153520" src="https://github.com/user-attachments/assets/f633abc7-241f-47db-bf95-745295dc2d9a" /> --> 𝐊𝐢𝐦'𝐬!
 <img width="689" height="559" alt="Untitled650_20261219160708" src="https://github.com/user-attachments/assets/e539a18d-1d82-4155-91b3-d6e43257c455" /> --> 𝐓𝐡𝐞𝐨'𝐬!
+<img width="689" height="559" alt="Untitled651_20261219162658" src="https://github.com/user-attachments/assets/a2b16256-b3ef-4cf7-b3ff-d8dec9c13b42" /> --> 𝐂𝐡𝐞𝐝𝐝𝐚𝐫'𝐬! 
+
 
 
 
